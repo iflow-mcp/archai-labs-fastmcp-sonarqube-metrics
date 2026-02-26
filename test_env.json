@@ -1,0 +1,1 @@
+{"SONARQUBE_URL": "http://localhost:9000", "SONARQUBE_TOKEN": "test_token_123456789", "TRANSPORT": "stdio"}

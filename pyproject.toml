@@ -1,5 +1,9 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "fastmcp-sonarqube-metrics"
+name = "iflow-mcp_archai-labs-fastmcp-sonarqube-metrics"
 version = "0.0.1"
 description = "An MCP server that interacts with SonarQube for metrics."
 readme = "README.md"
@@ -16,3 +20,10 @@ dependencies = [
     "pydantic>=2.11.4",
     "python-dotenv>=1.1.0",
 ]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["iflow_mcp_archai_labs_fastmcp_sonarqube_metrics*"]
+
+[project.scripts]
+iflow-mcp-sonarqube-metrics = "iflow_mcp_archai_labs_fastmcp_sonarqube_metrics.server:main"
